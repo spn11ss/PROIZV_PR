@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f5286df2f76d4effba69f342cba70c59" Name="Diagram1">
+        <EntityTypeShape EntityType="PPModel.Groups" Width="1.5" PointX="3" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.PracticalWorks" Width="1.5" PointX="7.5" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.Roles" Width="1.5" PointX="0.75" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.Students" Width="1.5" PointX="5.25" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.StudentWorks" Width="1.5" PointX="8.25" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.Subjects" Width="1.5" PointX="3" PointY="11" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.TeacherAssignments" Width="1.5" PointX="5.25" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.Users" Width="1.5" PointX="3" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PPModel.WorkStatuses" Width="1.5" PointX="6" PointY="8.125" IsExpanded="true" />
+        <AssociationConnector Association="PPModel.FK__Students__GroupI__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__TeacherAs__Group__5CD6CB2B" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__Practical__Assig__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__StudentWo__WorkI__693CA210" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__Users__RoleId__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__Students__UserId__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__StudentWo__Statu__6A30C649" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__StudentWo__Stude__68487DD7" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__TeacherAs__Subje__5BE2A6F2" ManuallyRouted="false" />
+        <AssociationConnector Association="PPModel.FK__TeacherAs__Teach__5AEE82B9" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
